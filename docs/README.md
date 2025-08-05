@@ -1,10 +1,10 @@
-# Python Template Documentation
+# Writer's Anvil Documentation
 
-Welcome to the Python Template documentation. This is a modern Python project template with comprehensive tooling and best practices built-in.
+Welcome to the Writer's Anvil documentation. This is a modern Python project template with comprehensive tooling and best practices built-in.
 
 ## 🚀 Quick Start
 
-1. Clone the repository: `git clone https://github.com/username/python-template.git`
+1. Clone the repository: `git clone https://github.com/alexdong/writers-anvil.git`
 2. Install uv: `curl -LsSf https://astral.sh/uv/install.sh | sh`
 3. Install dependencies: `uv pip install -r pyproject.toml`
 4. Run tests: `make test`
@@ -66,6 +66,6 @@ Contributions are welcome! Please read the coding standards in `Python.md` befor
 
 ---
 
-[GitHub Repository](https://github.com/username/python-template) | 
-[Issues](https://github.com/username/python-template/issues) | 
-[Pull Requests](https://github.com/username/python-template/pulls)
+[GitHub Repository](https://github.com/alexdong/writers-anvil) | 
+[Issues](https://github.com/alexdong/writers-anvil/issues) | 
+[Pull Requests](https://github.com/alexdong/writers-anvil/pulls)

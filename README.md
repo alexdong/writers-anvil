@@ -1,4 +1,4 @@
-# python-template
+# writer's anvil
 
 A modern Python project template with comprehensive tooling and documentation ready for GitHub Pages hosting.
 
